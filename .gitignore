@@ -1,0 +1,34 @@
+requirements.txt
+requirements_copied.txt
+mra_list_roadmap.py
+
+# Virtual environment
+.venv/
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# C extensions
+*.so
+*.pyd
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Pytest and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Databases
+*.sqlite3
+
+# Environment variables
+.env
